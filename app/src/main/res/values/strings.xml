@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Inventory Scanner</string>
+    <string name="login_title">Inventory System</string>
+    <string name="login_subtitle">Mobile Scanner</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_scan_qr">Scan QR Code</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_save">Save Tunnel</string>
+    <string name="btn_scan_another">Scan Another</string>
+    <string name="btn_clear">Clear</string>
+    <string name="label_batch_number">Batch No</string>
+    <string name="label_item">Item</string>
+    <string name="label_lot_number">Lot No</string>
+    <string name="label_expiry">Expiry Date</string>
+    <string name="label_status">Status</string>
+    <string name="label_tunnel">Tunnel</string>
+    <string name="label_select_tunnel">Select Tunnel</string>
+    <string name="tunnel_a">A</string>
+    <string name="tunnel_b">B</string>
+    <string name="tunnel_c">C</string>
+    <string name="not_assigned">Not assigned</string>
+    <string name="scan_prompt">Scan Batch QR Code</string>
+</resources>

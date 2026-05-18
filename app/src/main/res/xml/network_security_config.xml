@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network security config allowing cleartext HTTP to local dev servers.
+    REMOVE or RESTRICT this config in production — use HTTPS only.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Android emulator → host machine localhost -->
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <!-- Real device on local WiFi — replace with your laptop's actual IP -->
+        <domain includeSubdomains="false">192.168.0.149</domain>
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>
